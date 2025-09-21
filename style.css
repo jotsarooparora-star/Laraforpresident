@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f9;
+  color: #333;
+  line-height: 1.6;
+  font-size: 18px;
+  text-align: center; /* sorgt dafür, dass Text und Inline-Elemente mittig sind */
+}
+
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 48px;     /* sehr groß */
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 32px;     /* groß, aber kleiner als h1 */
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 20px;     /* leicht größer als normal */
+}
+
+.media .caption {
+  font-style: italic;
+  margin-top: 5px;
+  color: #555;
+  font-size: 16px;     /* etwas kleiner, damit Bildunterschriften nicht ablenken */
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+}
